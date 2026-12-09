@@ -8,7 +8,6 @@ from collections import defaultdict, deque
 
 import imageio_ffmpeg
 from openai import OpenAI
-
 from telegram import Update
 from telegram.constants import ChatAction
 
