@@ -222,7 +222,8 @@ async def supabase_request(method: str, path: str, body=None, extra_headers=None
         except urllib.error.HTTPError as exc:
             return exc.code, exc.read().decode("utf-8", errors="replace")
         except Exception as exc:
-            return None, str(exc)async def load_persistent_stats():
+            return None, str(exc) 
+            async def load_persistent_stats():
     """Load the first stats row; create one only if the table is empty."""
     global stats_row_id
 
